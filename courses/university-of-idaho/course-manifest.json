@@ -7,8 +7,10 @@
   "tees_total": 72,
   "pins_total": 72,
   "status": "in-development",
-  "playable_verified": false, "sgt_published": false,
+  "playable_verified": false,
+  "sgt_published": false,
   "toolchain": {"target_simulator": "GSPro", "authoring": "Unity / GreenKeeper", "package": "UniversityOfIdaho.unitypackage"},
   "provenance": {"redistribution_cleared": true, "scope": "included authoring assets", "sources": "Sources.json"},
-  "package_sha256": "06ff3275a64f05f0fbc65532424acfae4f4d5e0bd8f61857a2b77c0e2fcc2ca9"
+  "package_sha256": "fc0b25da7c6d238491c594c61a2d4d7b82236d96818600c531b226ee9d169306",
+  "upgrade_asset_sha256": {"Assets/RegionalGolf/Courses/UniversityOfIdaho/Placements.json": "2f593ab405b3b11e3f67595c72fd90b917511e239244467bde8f3daab289c5c1", "Assets/RegionalGolf/Editor/BuildCourses.cs": "6ce8841d2baf82f1cf32ee36da2832f42af37fd6aefadd804d9e436b60a07b4c"}
 }

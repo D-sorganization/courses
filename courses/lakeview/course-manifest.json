@@ -7,8 +7,10 @@
   "tees_total": 36,
   "pins_total": 36,
   "status": "in-development",
-  "playable_verified": false, "sgt_published": false,
+  "playable_verified": false,
+  "sgt_published": false,
   "toolchain": {"target_simulator": "GSPro", "authoring": "Unity / GreenKeeper", "package": "Lakeview.unitypackage"},
   "provenance": {"redistribution_cleared": true, "scope": "included authoring assets", "sources": "Sources.json"},
-  "package_sha256": "5104e43c9801c4baecbff20ddd56f22c060c596caf87b0eb6a03993f297a7245"
+  "package_sha256": "648f0d224808fe3569fe3925fd411608aa5ab1e47706df35f2c7396c5e99e556",
+  "upgrade_asset_sha256": {"Assets/RegionalGolf/Courses/Lakeview/Placements.json": "a19f383c8c6aebc673e57c177b1e963192efda3020d770ccf92f985cf3947660", "Assets/RegionalGolf/Editor/BuildCourses.cs": "6ce8841d2baf82f1cf32ee36da2832f42af37fd6aefadd804d9e436b60a07b4c"}
 }

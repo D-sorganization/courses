@@ -7,8 +7,10 @@
   "tees_total": 72,
   "pins_total": 72,
   "status": "in-development",
-  "playable_verified": false, "sgt_published": false,
+  "playable_verified": false,
+  "sgt_published": false,
   "toolchain": {"target_simulator": "GSPro", "authoring": "Unity / GreenKeeper", "package": "PolsonChampionship.unitypackage"},
   "provenance": {"redistribution_cleared": true, "scope": "included authoring assets", "sources": "Sources.json"},
-  "package_sha256": "d8fca87313b1e48edd72a4b7ba8873e7e62549e112c21940c3a8df9e92a5cd41"
+  "package_sha256": "f31618945b0f237bd782fd08df3e7104698d7ac1c38ca9460e8673b9a06fa098",
+  "upgrade_asset_sha256": {"Assets/RegionalGolf/Courses/PolsonChampionship/Placements.json": "7e2129eb8065e5107b8dac7e6c9b50ba372a947ba342d81af456258ba8c99484", "Assets/RegionalGolf/Editor/BuildCourses.cs": "6ce8841d2baf82f1cf32ee36da2832f42af37fd6aefadd804d9e436b60a07b4c"}
 }

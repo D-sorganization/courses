@@ -35,3 +35,11 @@ def test_package_matches_manifest(slug):
     assert {marker["hole"] for marker in markers if marker["type"] == "Pin"} == set(
         range(1, manifest["holes"] + 1)
     )
+
+    for marker in markers:
+        if marker["type"] == "Tee":
+            x, _, z = marker["xyz"]
+            aim_x, aim_z = marker["aimXZ"]
+            assert 0.01 < (aim_x - x) ** 2 + (aim_z - z) ** 2 < 650**2
+        else:
+            assert "aimXZ" not in marker

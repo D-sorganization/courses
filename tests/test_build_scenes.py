@@ -38,12 +38,46 @@ def test_preflight_detects_edits_on_disk(tmp_path):
 def test_success_receipt_requires_collider_counts_and_all_generated_assets(tmp_path):
     manifest = {"tees_total": 72, "pins_total": 72, "holes": 18}
     report = tmp_path / "CourseReview.qa.txt"
-    report.write_text("72 tees, 72 pins and 18 green centers hit")
+    report.write_text(
+        "72 tees, 72 pins and 18 green centers hit\nVerified tee bearings: 72.\n"
+    )
     with pytest.raises(ValueError, match="Missing"):
         scenes.check_receipt(report, "NewMexicoState", manifest)
     for name in ("NewMexicoState.prefab", "CourseAssets.asset", "CourseReview.unity"):
         (tmp_path / name).write_text("fixture")
     scenes.check_receipt(report, "NewMexicoState", manifest)
+    report.write_text(
+        "72 tees, 72 pins and 18 green centers hit\nVerified tee bearings: 0.\n"
+    )
+    with pytest.raises(ValueError, match="bearings"):
+        scenes.check_receipt(report, "NewMexicoState", manifest)
     report.write_text("Incomplete scene")
     with pytest.raises(ValueError, match="counts"):
         scenes.check_receipt(report, "NewMexicoState", manifest)
+
+
+def test_upgrade_accepts_only_known_previous_bytes_with_matching_guid(tmp_path):
+    import tarfile
+
+    source = Path(__file__).resolve().parents[1] / "courses/china-creek"
+    manifest = json.loads((source / "course-manifest.json").read_text())
+    package = source / manifest["toolchain"]["package"]
+    name = "Assets/RegionalGolf/Editor/BuildCourses.cs"
+    with tarfile.open(package) as archive:
+        guid = next(
+            member.name.split("/")[0]
+            for member in archive
+            if member.name.endswith("/pathname")
+            and archive.extractfile(member).read().decode() == name
+        )
+    target = tmp_path / name
+    target.parent.mkdir(parents=True)
+    target.write_bytes(b"previous release")
+    known = {name: hashlib.sha256(target.read_bytes()).hexdigest()}
+    with pytest.raises(ValueError, match="local edit"):
+        scenes.verify_package(tmp_path, package, manifest["package_sha256"], known)
+    target.with_name(target.name + ".meta").write_text("guid: " + guid + "\n")
+    scenes.verify_package(tmp_path, package, manifest["package_sha256"], known)
+    target.write_bytes(b"user edit")
+    with pytest.raises(ValueError, match="local edit"):
+        scenes.verify_package(tmp_path, package, manifest["package_sha256"], known)

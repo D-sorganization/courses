@@ -7,8 +7,10 @@
   "tees_total": 27,
   "pins_total": 36,
   "status": "in-development",
-  "playable_verified": false, "sgt_published": false,
+  "playable_verified": false,
+  "sgt_published": false,
   "toolchain": {"target_simulator": "GSPro", "authoring": "Unity / GreenKeeper", "package": "Buckskin.unitypackage"},
   "provenance": {"redistribution_cleared": true, "scope": "included authoring assets", "sources": "Sources.json"},
-  "package_sha256": "089f62225702477fa84c3cf83b2c6c299ab17d88dfc2f935e4ffbdb83acc934e"
+  "package_sha256": "1c67672fe85642666495d83b03cfc278f99979073750bd9d8a01fc5dda94be06",
+  "upgrade_asset_sha256": {"Assets/RegionalGolf/Courses/Buckskin/Placements.json": "f340d7e92f1075dd112a73b4bc9a6aecdd6f746d34b31cda0358b7c31e0c3edd", "Assets/RegionalGolf/Editor/BuildCourses.cs": "6ce8841d2baf82f1cf32ee36da2832f42af37fd6aefadd804d9e436b60a07b4c"}
 }
