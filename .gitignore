@@ -1,0 +1,64 @@
+# Unity generated folders
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+[Rr]ecordings/
+Assets/AssetStoreTools*
+
+# IDE / OS
+.vs/
+.vscode/
+.idea/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+.DS_Store
+Thumbs.db
+
+# Generated GSPro / Unity binary builds & large raw inputs
+*.unity3d
+*.gsp
+*.gspcourse
+*.zip
+*.7z
+*.rar
+*.las
+*.laz
+*.tif
+*.tiff
+*.dem
+*.img
+
+# Local licenses, secrets, proprietary toolkits & raw imagery
+.env
+.env.*
+*.lic
+*.key
+*license*
+*secret*
+raw-imagery/
+proprietary/
+
+# Python / tests
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
