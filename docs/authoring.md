@@ -22,3 +22,17 @@ Do **not** assume the latest Unity or Blender release is compatible with OPCD or
 1. **Commit only cleared sources:** Versioned manifests (`course-manifest.json`), provenance metadata, reproducible Python/terrain prep scripts, and authored geometry cleared for public redistribution.
 2. **Exclude raw proprietary inputs:** Keep large raw LiDAR archives, proprietary satellite tiles, licensed Unity Asset Store packages, local license files, and compiled `.unity3d`/`.gsp` builds out of git (enforced by `.gitignore`).
 3. **Document regeneration:** Every course README must list omitted raw inputs and how to regenerate local build artifacts from public or licensed sources.
+
+## Build the checked-in scenes
+
+From a Windows clone, run these commands in PowerShell with Python 3.11 or later. Set the project path to the existing GreenKeeper-configured Unity project and close its editor before the build.
+
+```powershell
+$project = 'D:\Golf\GreenKeeperProject'
+py -3 scripts/build_scenes.py --project "$project" --check-only
+py -3 scripts/build_scenes.py --project "$project"
+```
+
+Use `--courses new-mexico-state university-of-idaho` to build just those layouts. The command locates the Unity Hub editor pinned by the project's `ProjectVersion.txt`. For a custom installation, pass that version's executable with `--unity-editor`. The preflight checks all selected package digests and scans existing project assets for GUID conflicts and local edits.
+
+Each successful build produces a new prefab, scene, asset bank and collider report. The command records the package digest, editor version, and collider report location under `Library/RegionalCourseBuild/run-*`. If a course fails, consult its import or build log and rerun it using `--courses`. In GreenKeeper, register the holes and lie types, configure penalties and export each layout. Record the simulator rounds in [the playtest checklist](playtest.md).
