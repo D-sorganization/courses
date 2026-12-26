@@ -1,0 +1,14 @@
+{
+  "schema_version": "1.0.0",
+  "slug": "polson-bay-championship",
+  "name": "Polson Bay Championship Course",
+  "location": {"city": "Polson", "region": "MT", "country": "US"},
+  "holes": 18,
+  "tees_total": 72,
+  "pins_total": 72,
+  "status": "in-development",
+  "playable_verified": false, "sgt_published": false,
+  "toolchain": {"target_simulator": "GSPro", "authoring": "Unity / GreenKeeper", "package": "PolsonChampionship.unitypackage"},
+  "provenance": {"redistribution_cleared": true, "scope": "included authoring assets", "sources": "Sources.json"},
+  "package_sha256": "d8fca87313b1e48edd72a4b7ba8873e7e62549e112c21940c3a8df9e92a5cd41"
+}

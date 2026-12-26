@@ -2,30 +2,13 @@
   "schema_version": "1.0.0",
   "slug": "sun-willows",
   "name": "Sun Willows Golf Course",
-  "location": {
-    "city": "Pasco",
-    "region": "WA",
-    "country": "US"
-  },
+  "location": {"city": "Pasco", "region": "WA", "country": "US"},
   "holes": 18,
   "tees_total": 90,
   "pins_total": 72,
-  "status": "authoring-scaffold",
-  "playable_verified": false,
-  "sgt_published": false,
-  "toolchain": {
-    "target_simulator": "GSPro",
-    "pipeline": "OPCD / GreenKeeper / Unity",
-    "unity_version_pinned": "pending-archive-verification",
-    "blender_version_pinned": "pending-archive-verification"
-  },
-  "provenance": {
-    "terrain_source": "pending-redistribution-audit",
-    "redistribution_cleared": false,
-    "omitted_inputs": [
-      "raw-authoring-zip-archive",
-      "raw-satellite-imagery",
-      "compiled-gspro-bundle"
-    ]
-  }
+  "status": "in-development",
+  "playable_verified": false, "sgt_published": false,
+  "toolchain": {"target_simulator": "GSPro", "authoring": "Unity / GreenKeeper", "package": "SunWillows.unitypackage"},
+  "provenance": {"redistribution_cleared": true, "scope": "included authoring assets", "sources": "Attribution.md"},
+  "package_sha256": "300ebe58b739f8631c7a39db968462d93629e50e6de7a88c2d342c3eeee251bb"
 }

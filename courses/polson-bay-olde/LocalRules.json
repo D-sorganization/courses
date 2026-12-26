@@ -1,0 +1,18 @@
+{
+  "source": "https://www.polsonbaygolf.com/golf/olde-course/",
+  "rules": [
+    "When a road or parking lot is marked out of bounds, a ball that crosses it and finishes on the far side is out of bounds, including when the far side lies on another part of the course.",
+    "Treat wildflower areas as ground under repair.",
+    "Use yellow for a yellow-staked penalty area and red for a red-staked area."
+  ],
+  "yardage_markers": {
+    "target": "green center",
+    "colors_by_yards": {
+      "100": "Red",
+      "150": "White",
+      "200": "Blue",
+      "250": "Gold"
+    }
+  },
+  "geometry_status": "The cited club pages state the rules. They do not provide surveyed stake positions, affected footprint polygons or individual water-stake colors."
+}

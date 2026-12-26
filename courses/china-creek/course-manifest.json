@@ -1,0 +1,14 @@
+{
+  "schema_version": "1.0.0",
+  "slug": "china-creek",
+  "name": "China Creek Golf Course",
+  "location": {"city": "Arlington", "region": "OR", "country": "US"},
+  "holes": 9,
+  "tees_total": 36,
+  "pins_total": 36,
+  "status": "in-development",
+  "playable_verified": false, "sgt_published": false,
+  "toolchain": {"target_simulator": "GSPro", "authoring": "Unity / GreenKeeper", "package": "ChinaCreek.unitypackage"},
+  "provenance": {"redistribution_cleared": true, "scope": "included authoring assets", "sources": "Sources.json"},
+  "package_sha256": "8b9154a514922afc2026705035e29a4310f455f9da9ba216f50a9eac4d7c1e74"
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": "1.0.0",
+  "slug": "university-of-idaho",
+  "name": "University of Idaho Golf Course",
+  "location": {"city": "Moscow", "region": "ID", "country": "US"},
+  "holes": 18,
+  "tees_total": 72,
+  "pins_total": 72,
+  "status": "in-development",
+  "playable_verified": false, "sgt_published": false,
+  "toolchain": {"target_simulator": "GSPro", "authoring": "Unity / GreenKeeper", "package": "UniversityOfIdaho.unitypackage"},
+  "provenance": {"redistribution_cleared": true, "scope": "included authoring assets", "sources": "Sources.json"},
+  "package_sha256": "06ff3275a64f05f0fbc65532424acfae4f4d5e0bd8f61857a2b77c0e2fcc2ca9"
+}
