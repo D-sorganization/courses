@@ -1,0 +1,14 @@
+{
+  "schema_version": "1.0.0",
+  "slug": "polson-bay-olde",
+  "name": "Polson Bay Olde Course",
+  "location": {"city": "Polson", "region": "MT", "country": "US"},
+  "holes": 9,
+  "tees_total": 27,
+  "pins_total": 36,
+  "status": "in-development",
+  "playable_verified": false, "sgt_published": false,
+  "toolchain": {"target_simulator": "GSPro", "authoring": "Unity / GreenKeeper", "package": "PolsonOlde.unitypackage"},
+  "provenance": {"redistribution_cleared": true, "scope": "included authoring assets", "sources": "Sources.json"},
+  "package_sha256": "70c2a0d83af9a6ccb3312afb8ab4ad47a505ce69b45b5ee2b3ed40617cc85623"
+}

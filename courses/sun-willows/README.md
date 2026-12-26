@@ -1,18 +1,7 @@
-# Sun Willows Golf Course (Pasco, WA)
+# Sun Willows Golf Course
 
-- **Course:** Sun Willows Golf Course
-- **Location:** Pasco, Washington, USA
-- **Modeled Scope:** 18 holes, 90 tees, 72 pins
-- **Status:** `authoring-scaffold` (native GSPro export and 18-hole local playtest pending; **not** yet playable or published to SGT)
+Pasco, WA · 18 holes · 90 tee references · 72 proposed cups.
 
-## Provenance & Omitted Inputs
+Import **SunWillows.unitypackage** into the Unity project configured for your GreenKeeper version. Run **Tools → Sun Willows → Build course prefab and review scene**. The package supplies editable scene-building inputs and editor code. Use the scorecard and generated hole transforms to register the layout, assign native lie and penalty settings, and export. Record a full GSPro round in [playtest notes](../../docs/playtest.md).
 
-- Authoring archive and hole-review artifacts are currently held offline pending redistribution and provenance verification before any binary or derived mesh assets are added to this public repository.
-- Raw proprietary imagery, licensed third-party asset packs, local toolkits, and compiled Unity/GSPro bundles are intentionally excluded from git history (see root `.gitignore`).
-- Once redistribution-cleared authored geometry and terrain provenance are verified, they will be committed here alongside reproducible build instructions.
-
-## Next Validation Milestones
-
-1. Verify Unity/OPCD project version and import cleared Sun Willows authoring assets locally.
-2. Validate GreenKeeper tee, pin, surface, collider, and yardage setup.
-3. Export native GSPro course bundle and complete a full 18-hole local playtest (see `docs/playtest.md`).
+The accompanying gzip files expand with any standard gzip reader. Geometry coordinates are WGS84 longitude and latitude. Course data © OpenStreetMap contributors, available under [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/). Public USGS elevation and USDA NAIP data informed the authored terrain. Refer to [Attribution.md](Attribution.md) for source records and retrieval details. Raw source imagery, scorecard scans, GreenKeeper and GSPro are obtained separately.

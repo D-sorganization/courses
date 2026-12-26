@@ -1,0 +1,20 @@
+{
+  "source": "https://www.polsonbaygolf.com/golf/championship/",
+  "rules": [
+    "The environmentally sensitive zone is closed to entry. Its limit uses white posts with green tops. A ball beyond that limit is out of bounds. Stance or swing interference for a ball in play permits relief within one club length of the nearest relief point that is no closer to the hole.",
+    "Treat planted flower beds as ground under repair.",
+    "Assign red or yellow penalty-area status from the actual stakes. The aerial wet edge supplies a starting reference.",
+    "The club uses red flags for front holes, yellow for middle holes and blue for back holes."
+  ],
+  "pin_table": "PinFlags.csv assigns model depth thirds along the approach direction at each candidate cup. Dividing the modeled green into equal depth thirds is an authoring choice. The club publishes the color convention.",
+  "yardage_markers": {
+    "target": "green center",
+    "colors_by_yards": {
+      "100": "Red",
+      "150": "White",
+      "200": "Blue",
+      "250": "Gold"
+    }
+  },
+  "geometry_status": "The cited club pages state the rules. They do not provide surveyed stake positions, affected footprint polygons or individual water-stake colors."
+}

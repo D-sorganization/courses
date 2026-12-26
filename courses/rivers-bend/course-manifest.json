@@ -1,0 +1,14 @@
+{
+  "schema_version": "1.0.0",
+  "slug": "rivers-bend",
+  "name": "River’s Bend Golf Course",
+  "location": {"city": "Thompson Falls", "region": "MT", "country": "US"},
+  "holes": 9,
+  "tees_total": 36,
+  "pins_total": 36,
+  "status": "in-development",
+  "playable_verified": false, "sgt_published": false,
+  "toolchain": {"target_simulator": "GSPro", "authoring": "Unity / GreenKeeper", "package": "RiversBend.unitypackage"},
+  "provenance": {"redistribution_cleared": true, "scope": "included authoring assets", "sources": "Sources.json"},
+  "package_sha256": "1929cd86c36181c0efec40a250f34543ddc709e05c0e5ef6411ec94dbe5f55f9"
+}
