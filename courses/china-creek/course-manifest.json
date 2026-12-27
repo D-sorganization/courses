@@ -11,6 +11,6 @@
   "sgt_published": false,
   "toolchain": {"target_simulator": "GSPro", "authoring": "Unity / GreenKeeper", "package": "ChinaCreek.unitypackage"},
   "provenance": {"redistribution_cleared": true, "scope": "included authoring assets", "sources": "Sources.json"},
-  "package_sha256": "cf4d4de26385f71d3a8ca12fdda8624d92009acbccc61f836e756fed80eaf358",
-  "upgrade_asset_sha256": {"Assets/RegionalGolf/Courses/ChinaCreek/Placements.json": "61d0b20f19aa12a4510c4c91e3affc4426c76335fdce322c823b3063ac2f3164", "Assets/RegionalGolf/Editor/BuildCourses.cs": "6ce8841d2baf82f1cf32ee36da2832f42af37fd6aefadd804d9e436b60a07b4c"}
+  "package_sha256": "b7ea3d357f2bd5595892716515d199252cacc1cb3b9276e7e6927415e0ce8ab9",
+  "upgrade_asset_sha256": {"Assets/RegionalGolf/Courses/ChinaCreek/Placements.json": ["61d0b20f19aa12a4510c4c91e3affc4426c76335fdce322c823b3063ac2f3164", "f63f7c8fcda3b3b09addd48cfdec6c4c2d589b2829e8301fe186e142d6f83d4d"], "Assets/RegionalGolf/Editor/BuildCourses.cs": "6ce8841d2baf82f1cf32ee36da2832f42af37fd6aefadd804d9e436b60a07b4c", "Assets/RegionalGolf/Courses/ChinaCreek/Boundaries.json": ["1bf4842d24c4eff1dc1dbd889cca6b39767795f4065193eb3fde59c67c908eaa"], "Assets/RegionalGolf/Courses/ChinaCreek/Course.json": ["0aa8c83ce7c1cdb433b7c89897b4cd03cc771d6e843550ed474698d9ec296ca6"], "Assets/RegionalGolf/Courses/ChinaCreek/Ground.jpg": ["c563b3eda6d5a45428e385cc92c14162e1c556a8cd39cf71e1852d0865a79341"], "Assets/RegionalGolf/Courses/ChinaCreek/Terrain.bytes": ["2434ff7a36ea2d8cfd7a4129e786f23e59155974a0882727be466805908e4212"], "Assets/RegionalGolf/Courses/ChinaCreek/Trees.json": ["7ef5d13d444fa489bb327dbd3cc07785c7f31c5728ee3182260066e9628f752f"]}
 }

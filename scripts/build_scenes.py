@@ -65,10 +65,12 @@ def verify_package(project, package, wanted_digest, previous=None):
                     if metadata.is_file()
                     else None
                 )
-                if not target.is_file() or digest(target) not in {
-                    upstream,
-                    previous_digest,
-                }:
+                accepted = {upstream}
+                if isinstance(previous_digest, list):
+                    accepted.update(previous_digest)
+                elif previous_digest:
+                    accepted.add(previous_digest)
+                if not target.is_file() or digest(target) not in accepted:
                     raise ValueError(f"Existing local edit at {target}")
 
 

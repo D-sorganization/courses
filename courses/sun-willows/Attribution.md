@@ -2,10 +2,9 @@
 
 ## Golf course
 
-Sun Willows Golf Course, Pasco, Washington. The club's published scorecard supplies the factual pars, yardages and handicap indices. GolfTraxx's labeled front, center and back green reference markers helped identify the 18 putting surfaces in the USDA orthophoto. The hole layouts, reconstructed tees, surface vectors, scenery and proposed cups in this package are independently authored. No commercial golf-game map, recording or course asset is included.
+Sun Willows Golf Course, Pasco, Washington. The club's published scorecard supplies the factual pars, yardages and handicap indices. The green center is the interior centroid of the putting outline fitted to USDA NAIP imagery. The front and back controls intersect that outline along the final approach. GreenControls.geojson records all 54 calculated controls. The hole layouts, reconstructed tees, surface vectors, scenery and proposed cups in this package are independently authored. No commercial golf-game map, recording or course asset is included.
 
 - [Sun Willows official scorecard](https://www.playsunwillows.com/golf-course/scorecard)
-- [GolfTraxx reference layout](https://golftraxx.com/full-layout?city=Pasco&coursename=Sun+Willows+Golf+Course&state=WA&static=true&zipcode=99301)
 - [Visit Tri-Cities course description](https://www.visittri-cities.com/directory/sun-willows-golf-course/)
 
 ## Terrain and imagery

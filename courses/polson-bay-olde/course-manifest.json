@@ -11,6 +11,6 @@
   "sgt_published": false,
   "toolchain": {"target_simulator": "GSPro", "authoring": "Unity / GreenKeeper", "package": "PolsonOlde.unitypackage"},
   "provenance": {"redistribution_cleared": true, "scope": "included authoring assets", "sources": "Sources.json"},
-  "package_sha256": "83816bb772d2cb3f15bc795cf76026524624a8bd8facaa68a3c3b5c75e3b9237",
-  "upgrade_asset_sha256": {"Assets/RegionalGolf/Courses/PolsonOlde/Placements.json": "3828a77a6fe2575a7aa27e653c40ea4b73373809959f63d75cf65a32f913ff79", "Assets/RegionalGolf/Editor/BuildCourses.cs": "6ce8841d2baf82f1cf32ee36da2832f42af37fd6aefadd804d9e436b60a07b4c"}
+  "package_sha256": "cc2665dc03deed0c3a44711616e28246c3a44d81ad1d41da17d1e873ab4ddde2",
+  "upgrade_asset_sha256": {"Assets/RegionalGolf/Courses/PolsonOlde/Placements.json": ["3828a77a6fe2575a7aa27e653c40ea4b73373809959f63d75cf65a32f913ff79", "55fbf0fa9ce57f77fc2cd503f844eb8d26a090af5b6b2aa11787647e3dcdb60a"], "Assets/RegionalGolf/Editor/BuildCourses.cs": "6ce8841d2baf82f1cf32ee36da2832f42af37fd6aefadd804d9e436b60a07b4c", "Assets/RegionalGolf/Courses/PolsonOlde/Boundaries.json": ["e34678731734076a83346e2eeedc6adf8628f0cc5a6b04ce67a90a33d53abe0e"], "Assets/RegionalGolf/Courses/PolsonOlde/Course.json": ["135a56c66ebbbf3235eaa31376cdfcc7ca19d21d7cfcf078bfc4666aacbf211b"], "Assets/RegionalGolf/Courses/PolsonOlde/Ground.jpg": ["a87b997d6a7f953eebe19e3e73c4f841c3facef2f2f12a2b4f839f3a6b2b18f3"], "Assets/RegionalGolf/Courses/PolsonOlde/Terrain.bytes": ["9f8efe4e0423887d5b2027ab5bc3ea6ffce0a852f16de2dab9efbe48ad9a793a"], "Assets/RegionalGolf/Courses/PolsonOlde/Trees.json": ["738d98c068b5283e59655ff6ab103a30e0ae00434ec8f47239797b0a6cd9502f"]}
 }

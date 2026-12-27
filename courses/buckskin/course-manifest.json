@@ -11,6 +11,6 @@
   "sgt_published": false,
   "toolchain": {"target_simulator": "GSPro", "authoring": "Unity / GreenKeeper", "package": "Buckskin.unitypackage"},
   "provenance": {"redistribution_cleared": true, "scope": "included authoring assets", "sources": "Sources.json"},
-  "package_sha256": "1c67672fe85642666495d83b03cfc278f99979073750bd9d8a01fc5dda94be06",
-  "upgrade_asset_sha256": {"Assets/RegionalGolf/Courses/Buckskin/Placements.json": "f340d7e92f1075dd112a73b4bc9a6aecdd6f746d34b31cda0358b7c31e0c3edd", "Assets/RegionalGolf/Editor/BuildCourses.cs": "6ce8841d2baf82f1cf32ee36da2832f42af37fd6aefadd804d9e436b60a07b4c"}
+  "package_sha256": "09237a0574d10e7398de7cf7ff186956e361076c8f046015a6d500ef09974b1e",
+  "upgrade_asset_sha256": {"Assets/RegionalGolf/Courses/Buckskin/Placements.json": ["f340d7e92f1075dd112a73b4bc9a6aecdd6f746d34b31cda0358b7c31e0c3edd", "daf116b9442a1972caa9796b5b7fc2653311c6911773e3cadc0b43aac59f642a"], "Assets/RegionalGolf/Editor/BuildCourses.cs": "6ce8841d2baf82f1cf32ee36da2832f42af37fd6aefadd804d9e436b60a07b4c", "Assets/RegionalGolf/Courses/Buckskin/Course.json": ["b92e93fd5420f551987192ca01c651a5807b376e446a98ca47aa80d50f6616f4"], "Assets/RegionalGolf/Courses/Buckskin/Ground.jpg": ["c212602df699a3974d2dcbfc32a571c7c7cf413c582de432eadd602e7f0af748"], "Assets/RegionalGolf/Courses/Buckskin/Terrain.bytes": ["962ff4a59566a911e922b1e335d4285c916f1d4f2e5439fe066b9c902391cda5"], "Assets/RegionalGolf/Courses/Buckskin/Trees.json": ["930a6a07c6321f6459a90baa1bff337d75d0db026d11df57df71ec4d0bf1346c"]}
 }

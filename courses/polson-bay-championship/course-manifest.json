@@ -11,6 +11,6 @@
   "sgt_published": false,
   "toolchain": {"target_simulator": "GSPro", "authoring": "Unity / GreenKeeper", "package": "PolsonChampionship.unitypackage"},
   "provenance": {"redistribution_cleared": true, "scope": "included authoring assets", "sources": "Sources.json"},
-  "package_sha256": "f31618945b0f237bd782fd08df3e7104698d7ac1c38ca9460e8673b9a06fa098",
-  "upgrade_asset_sha256": {"Assets/RegionalGolf/Courses/PolsonChampionship/Placements.json": "7e2129eb8065e5107b8dac7e6c9b50ba372a947ba342d81af456258ba8c99484", "Assets/RegionalGolf/Editor/BuildCourses.cs": "6ce8841d2baf82f1cf32ee36da2832f42af37fd6aefadd804d9e436b60a07b4c"}
+  "package_sha256": "8669f85ca642dcf6474d22428fc46cd7acd57e60c8bae007b865ef8ea2fcc2ab",
+  "upgrade_asset_sha256": {"Assets/RegionalGolf/Courses/PolsonChampionship/Placements.json": ["7e2129eb8065e5107b8dac7e6c9b50ba372a947ba342d81af456258ba8c99484", "80a40115346557d4121959d98835e0734c46703352591be562f38a2e914fa775"], "Assets/RegionalGolf/Editor/BuildCourses.cs": "6ce8841d2baf82f1cf32ee36da2832f42af37fd6aefadd804d9e436b60a07b4c", "Assets/RegionalGolf/Courses/PolsonChampionship/Boundaries.json": ["cb3552cd00dc56d78d5dcfbdcaa4cba22eb7ae1296d20305b06d7014319b4020"], "Assets/RegionalGolf/Courses/PolsonChampionship/Course.json": ["5c2233a441942575594bc2a943960899330848743466af6397d1eca1840c7459"], "Assets/RegionalGolf/Courses/PolsonChampionship/Ground.jpg": ["4eaa5b2451aa45c376035ec0522a70e9e1e77d811ecd31efd8e32e4050542abd"], "Assets/RegionalGolf/Courses/PolsonChampionship/Terrain.bytes": ["dca912257e53ab8be1ed09b36000a5002f578786799fe4c1bb1e78b4e8d7d5b8"], "Assets/RegionalGolf/Courses/PolsonChampionship/Trees.json": ["738d98c068b5283e59655ff6ab103a30e0ae00434ec8f47239797b0a6cd9502f"]}
 }

@@ -11,6 +11,6 @@
   "sgt_published": false,
   "toolchain": {"target_simulator": "GSPro", "authoring": "Unity / GreenKeeper", "package": "SunWillows.unitypackage"},
   "provenance": {"redistribution_cleared": true, "scope": "included authoring assets", "sources": "Attribution.md"},
-  "package_sha256": "0aeafd29c52b16f487a7f8d7356c082eefae6281830efbe24e075ca6c98f0772",
-  "upgrade_asset_sha256": {"Assets/SunWillows/Editor/BuildSunWillows.cs": "e174c1f84648092727c24581f0e6962697c73003da896a5d8119bc96ef9f94d7", "Assets/SunWillows/Source/Placements.json": "a50b554ccbfa3f6793abc0328334d9552711ea04ca02d1b1d0a69e20894b63f1"}
+  "package_sha256": "3f3897ae6f4ac4cae61802898484b9223ce698a56e28ff31793a957951f42092",
+  "upgrade_asset_sha256": {"Assets/SunWillows/Editor/BuildSunWillows.cs": "e174c1f84648092727c24581f0e6962697c73003da896a5d8119bc96ef9f94d7", "Assets/SunWillows/Source/Placements.json": ["a50b554ccbfa3f6793abc0328334d9552711ea04ca02d1b1d0a69e20894b63f1", "5e5f4a9e1883a1f5242eaef14e58d399dac44be03da2f27ac43249e9e6f9f316"], "Assets/SunWillows/Source/Ground.jpg": ["7778a7e7f27137046b7119a49d28c1aeaedc44b0bbe39a680ec0097c3c6f0703"], "Assets/SunWillows/Source/Terrain.bytes": ["b3f688ee2ea8eda1dcc1359fd96786aa5f205a797e8e1cc5527d29fd7b3ae380"]}
 }
