@@ -90,6 +90,20 @@ def read_markers(directory, manifest):
     return {(m["hole"], m["type"], m["variant"]): m for m in markers}
 
 
+def route_yardages(directory):
+    checks = directory / "YardageCheck.csv.gz"
+    if checks.is_file():
+        with gzip.open(checks, "rt", encoding="utf-8-sig", newline="") as stream:
+            return {
+                (int(r["hole"]), r["tee"]): float(r["model_yards"])
+                for r in csv.DictReader(stream)
+            }
+    with gzip.open(directory / "routes.geojson.gz", "rt", encoding="utf-8") as stream:
+        routes = json.load(stream)["features"]
+    properties = (r["properties"] for r in routes)
+    return {(r["hole"], r["tee"]): float(r["modeled_yd"]) for r in properties}
+
+
 def round_rows(slug, profile, category, pin):
     directory = COURSES / slug
     manifest = json.loads(
@@ -106,6 +120,7 @@ def round_rows(slug, profile, category, pin):
         raise ValueError(f"Scoring card does not cover the physical layout for {slug}")
     if len(records) == 9:
         records = records * 2
+    route_distances = route_yardages(directory)
     marks = read_markers(directory, manifest)
     rows = []
     for i, (
@@ -136,6 +151,7 @@ def round_rows(slug, profile, category, pin):
                 "tee": tee,
                 "card_par": int(par),
                 "card_yards": int(yards),
+                "modeled_route_yards": route_distances[hole, tee],
                 "full_card_rating": rating,
                 "full_card_slope": slope,
                 "stroke_index": int(index) if index else "",

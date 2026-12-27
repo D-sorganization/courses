@@ -33,3 +33,11 @@ def test_university_profiles_and_sun_willows():
     assert sum(r["card_yards"] for r in rows) == 5433
     assert rows[0]["stroke_index"] == 11
     assert math.isfinite(rows[0]["tee_bearing_deg"])
+
+
+def test_scorecard_and_modeled_distance_are_separate():
+    buck = native_round.round_rows("buckskin", "Blue", "Card", 2)
+    assert (buck[5]["card_yards"], buck[5]["modeled_route_yards"]) == (350, 318.9)
+    assert (buck[7]["card_yards"], buck[7]["modeled_route_yards"]) == (280, 277.1)
+    sun = native_round.round_rows("sun-willows", "Blue", "Card", 3)
+    assert (sun[11]["card_yards"], sun[11]["modeled_route_yards"]) == (362, 359.8)

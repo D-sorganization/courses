@@ -19,7 +19,7 @@ A course must **not** be marked `playable` or submitted to SGT until every check
 
 ## Prepare the test round
 
-Choose the tee and rating category from the source card. Run these commands from the checkout. The CSV records expected pars, indexes and yardages, tee coordinates and bearings, and the chosen cup coordinates. Unity-local X points east, Y is up and Z points north. Bearings run clockwise from north.
+Choose the tee and rating category from the source card. Run these commands from the checkout. The CSV records expected pars, indexes, printed yardages and modeled route lengths, plus the tee and cup coordinates and the opening bearings. Compare the scorecard and modeled columns when checking an apparent yardage discrepancy. The simulated distance to a selected cup may also vary with its position or a dogleg. Unity-local X points east, Y is up and Z points north. Bearings run clockwise from north.
 
 ```powershell
 py -3 scripts/native_round.py rivers-bend --list-profiles
