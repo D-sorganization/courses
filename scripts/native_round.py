@@ -67,7 +67,7 @@ def score_profiles(directory):
     return profiles
 
 
-def read_markers(directory, manifest):
+def read_package_assets(directory, manifest, filenames):
     package = directory / manifest["toolchain"]["package"]
     with package.open("rb") as source:
         if (
@@ -78,15 +78,24 @@ def read_markers(directory, manifest):
                 f"Package digest differs from manifest for {directory.name}"
             )
     with tarfile.open(package) as archive:
-        matches = [
-            member.name.split("/")[0]
-            for member in archive
-            if member.name.endswith("/pathname")
-            and archive.extractfile(member).read().endswith(b"/Placements.json")
-        ]
-        if len(matches) != 1:
-            raise ValueError(f"Expected one marker asset in {package}")
-        markers = json.load(archive.extractfile(matches[0] + "/asset"))["markers"]
+        assets = {}
+        for member in archive.getmembers():
+            if not member.name.endswith("/pathname"):
+                continue
+            filename = archive.extractfile(member).read().decode().rsplit("/", 1)[-1]
+            if filename in filenames:
+                if filename in assets:
+                    raise ValueError(f"Duplicate {filename} in {package}")
+                payload = member.name.split("/")[0] + "/asset"
+                assets[filename] = archive.extractfile(payload).read()
+        if set(assets) != set(filenames):
+            raise ValueError(f"Missing {set(filenames) - set(assets)} in {package}")
+    return assets
+
+
+def read_markers(directory, manifest):
+    assets = read_package_assets(directory, manifest, {"Placements.json"})
+    markers = json.loads(assets["Placements.json"])["markers"]
     return {(m["hole"], m["type"], m["variant"]): m for m in markers}
 
 
