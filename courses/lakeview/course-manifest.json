@@ -11,6 +11,6 @@
   "sgt_published": false,
   "toolchain": {"target_simulator": "GSPro", "authoring": "Unity / GreenKeeper", "package": "Lakeview.unitypackage"},
   "provenance": {"redistribution_cleared": true, "scope": "included authoring assets", "sources": "Sources.json"},
-  "package_sha256": "648f0d224808fe3569fe3925fd411608aa5ab1e47706df35f2c7396c5e99e556",
-  "upgrade_asset_sha256": {"Assets/RegionalGolf/Courses/Lakeview/Placements.json": "a19f383c8c6aebc673e57c177b1e963192efda3020d770ccf92f985cf3947660", "Assets/RegionalGolf/Editor/BuildCourses.cs": "6ce8841d2baf82f1cf32ee36da2832f42af37fd6aefadd804d9e436b60a07b4c"}
+  "package_sha256": "9c4790610153942973d6d31739f3e06d79b598910755ad3f0fdd889c08314276",
+  "upgrade_asset_sha256": {"Assets/RegionalGolf/Courses/Lakeview/Placements.json": ["a19f383c8c6aebc673e57c177b1e963192efda3020d770ccf92f985cf3947660", "637dc41599bfe0e8bbcb13ab5c6828636129843a6389c4b6f59e4ebe11689a7f"], "Assets/RegionalGolf/Editor/BuildCourses.cs": "6ce8841d2baf82f1cf32ee36da2832f42af37fd6aefadd804d9e436b60a07b4c", "Assets/RegionalGolf/Courses/Lakeview/Boundaries.json": ["140123645210489d5b76fb4752dbfa53732ca1fb2d3f323a4092fcdb61808499"], "Assets/RegionalGolf/Courses/Lakeview/Course.json": ["dbe3243a442ee7805da4784770e7d010017a1b05708369a3963dc59488e4ebce"], "Assets/RegionalGolf/Courses/Lakeview/Ground.jpg": ["8f64eb5852992eed5969373208ffbac64574e271d89a6151e1464b8298b66900"], "Assets/RegionalGolf/Courses/Lakeview/Terrain.bytes": ["1ac5c018c0b946d985618bc268cca70f38c6342b88226e7f08bd062800fcb7ea"]}
 }

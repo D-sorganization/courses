@@ -41,4 +41,8 @@ Each successful build produces a new prefab, scene, asset bank and collider repo
 
 A generated tee marker's blue local Z axis points down its intended opening line. The two `aimXZ` values in each tee's packaged Placements.json give the target in course-local metres (east and north). Use the marker's forward direction when registering that tee in GreenKeeper. The opening review camera uses the same bearing. Every generated collider report now records how many saved-prefab tee directions passed its angular check.
 
-All 468 opening lines were screened on the authored tree geometry using a 15-degree launch over the first 55 metres. Three university tees use small bearing adjustments. NMSU hole 6 Aggie aims 3.5° clockwise from the mapped reference. University of Idaho hole 10 Gold and Silver aim 5.5° and 2.5° counterclockwise, respectively. Compound doglegs keep their separate downstream aim markers.
+All 468 opening lines were screened on the authored tree geometry using a 15-degree launch over the first 55 metres. Five regional tees on Polson Olde and River’s Bend use adjustments of up to 6.75°. Three university tees also use small bearing adjustments. NMSU hole 6 Aggie aims 3.5° clockwise from the mapped reference. University of Idaho hole 10 Gold and Silver aim 5.5° and 2.5° counterclockwise, respectively. Compound doglegs keep their separate downstream aim markers.
+
+## Regional routing sources
+
+Each regional layout includes per-hole source records. Sun Willows includes the computed center and approach-aligned edges of each putting outline in GreenControls.geojson. The other six layouts identify the OpenStreetMap ways and USDA NAIP observations in RoutingSources.json. Tree shadow limits the putting-edge interpretation on Polson Olde holes 4 and 8. These edges are candidates for field verification. Rebuild the generated scenes when upgrading from an earlier revision.

@@ -78,6 +78,11 @@ def test_upgrade_accepts_only_known_previous_bytes_with_matching_guid(tmp_path):
         scenes.verify_package(tmp_path, package, manifest["package_sha256"], known)
     target.with_name(target.name + ".meta").write_text("guid: " + guid + "\n")
     scenes.verify_package(tmp_path, package, manifest["package_sha256"], known)
+    older = hashlib.sha256(b"older release").hexdigest()
+    known[name] = [known[name], older]
+    scenes.verify_package(tmp_path, package, manifest["package_sha256"], known)
+    target.write_bytes(b"older release")
+    scenes.verify_package(tmp_path, package, manifest["package_sha256"], known)
     target.write_bytes(b"user edit")
     with pytest.raises(ValueError, match="local edit"):
         scenes.verify_package(tmp_path, package, manifest["package_sha256"], known)
