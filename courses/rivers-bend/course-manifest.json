@@ -7,8 +7,10 @@
   "tees_total": 36,
   "pins_total": 36,
   "status": "in-development",
-  "playable_verified": false, "sgt_published": false,
+  "playable_verified": false,
+  "sgt_published": false,
   "toolchain": {"target_simulator": "GSPro", "authoring": "Unity / GreenKeeper", "package": "RiversBend.unitypackage"},
   "provenance": {"redistribution_cleared": true, "scope": "included authoring assets", "sources": "Sources.json"},
-  "package_sha256": "1929cd86c36181c0efec40a250f34543ddc709e05c0e5ef6411ec94dbe5f55f9"
+  "package_sha256": "5243168f27a0dac4f37caa15e3b9a0773ca8db913c3a49ddd60ad51f6146825d",
+  "upgrade_asset_sha256": {"Assets/RegionalGolf/Courses/RiversBend/Placements.json": "ec366f4e1000fa0ea61a232a80619761468059ada1aed82cb73a593f0ebe092a", "Assets/RegionalGolf/Editor/BuildCourses.cs": "6ce8841d2baf82f1cf32ee36da2832f42af37fd6aefadd804d9e436b60a07b4c"}
 }

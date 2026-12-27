@@ -36,3 +36,9 @@ py -3 scripts/build_scenes.py --project "$project"
 Use `--courses new-mexico-state university-of-idaho` to build just those layouts. The command locates the Unity Hub editor pinned by the project's `ProjectVersion.txt`. For a custom installation, pass that version's executable with `--unity-editor`. The preflight checks all selected package digests and scans existing project assets for GUID conflicts and local edits.
 
 Each successful build produces a new prefab, scene, asset bank and collider report. The command records the package digest, editor version, and collider report location under `Library/RegionalCourseBuild/run-*`. If a course fails, consult its import or build log and rerun it using `--courses`. In GreenKeeper, register the holes and lie types, configure penalties and export each layout. Record the simulator rounds in [the playtest checklist](playtest.md).
+
+### Tee orientation
+
+A generated tee marker's blue local Z axis points down its intended opening line. The two `aimXZ` values in each tee's packaged Placements.json give the target in course-local metres (east and north). Use the marker's forward direction when registering that tee in GreenKeeper. The opening review camera uses the same bearing. Every generated collider report now records how many saved-prefab tee directions passed its angular check.
+
+All 468 opening lines were screened on the authored tree geometry using a 15-degree launch over the first 55 metres. Three university tees use small bearing adjustments. NMSU hole 6 Aggie aims 3.5° clockwise from the mapped reference. University of Idaho hole 10 Gold and Silver aim 5.5° and 2.5° counterclockwise, respectively. Compound doglegs keep their separate downstream aim markers.

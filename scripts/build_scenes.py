@@ -32,7 +32,7 @@ def project_version(project):
     return match.group(1)
 
 
-def verify_package(project, package, wanted_digest):
+def verify_package(project, package, wanted_digest, previous=None):
     if digest(package) != wanted_digest:
         raise ValueError(f"Package digest differs from manifest: {package}")
     assets = (project / "Assets").resolve()
@@ -60,7 +60,15 @@ def verify_package(project, package, wanted_digest):
                 upstream = hashlib.file_digest(
                     archive.extractfile(payload), "sha256"
                 ).hexdigest()
-                if not target.is_file() or digest(target) != upstream:
+                previous_digest = (
+                    (previous or {}).get("/".join(parts))
+                    if metadata.is_file()
+                    else None
+                )
+                if not target.is_file() or digest(target) not in {
+                    upstream,
+                    previous_digest,
+                }:
                     raise ValueError(f"Existing local edit at {target}")
 
 
@@ -74,8 +82,11 @@ def check_receipt(report, code, manifest):
             **manifest
         )
     )
-    if expected not in report.read_text(encoding="utf-8-sig"):
+    text = report.read_text(encoding="utf-8-sig")
+    if expected not in text:
         raise ValueError(f"Unexpected collider counts in {report}")
+    if f"Verified tee bearings: {manifest['tees_total']}." not in text.splitlines():
+        raise ValueError(f"Unexpected tee bearings in {report}")
 
 
 def build(project, editor, manifest, package, logs):
@@ -142,7 +153,12 @@ def main():
     for slug in dict.fromkeys(args.courses):
         manifest = json.loads(choices[slug].read_text(encoding="utf-8"))
         package = choices[slug].parent / manifest["toolchain"]["package"]
-        verify_package(project, package, manifest["package_sha256"])
+        verify_package(
+            project,
+            package,
+            manifest["package_sha256"],
+            manifest.get("upgrade_asset_sha256"),
+        )
         layouts.append((slug, manifest, package))
     if args.check_only:
         print(f"Verified {len(layouts)} packages for Unity {version}.")

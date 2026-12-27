@@ -7,8 +7,10 @@
   "tees_total": 90,
   "pins_total": 72,
   "status": "in-development",
-  "playable_verified": false, "sgt_published": false,
+  "playable_verified": false,
+  "sgt_published": false,
   "toolchain": {"target_simulator": "GSPro", "authoring": "Unity / GreenKeeper", "package": "SunWillows.unitypackage"},
   "provenance": {"redistribution_cleared": true, "scope": "included authoring assets", "sources": "Attribution.md"},
-  "package_sha256": "300ebe58b739f8631c7a39db968462d93629e50e6de7a88c2d342c3eeee251bb"
+  "package_sha256": "0aeafd29c52b16f487a7f8d7356c082eefae6281830efbe24e075ca6c98f0772",
+  "upgrade_asset_sha256": {"Assets/SunWillows/Editor/BuildSunWillows.cs": "e174c1f84648092727c24581f0e6962697c73003da896a5d8119bc96ef9f94d7", "Assets/SunWillows/Source/Placements.json": "a50b554ccbfa3f6793abc0328334d9552711ea04ca02d1b1d0a69e20894b63f1"}
 }

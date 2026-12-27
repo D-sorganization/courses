@@ -7,8 +7,10 @@
   "tees_total": 72,
   "pins_total": 72,
   "status": "in-development",
-  "playable_verified": false, "sgt_published": false,
+  "playable_verified": false,
+  "sgt_published": false,
   "toolchain": {"target_simulator": "GSPro", "authoring": "Unity / GreenKeeper", "package": "NewMexicoState.unitypackage"},
   "provenance": {"redistribution_cleared": true, "scope": "included authoring assets", "sources": "Sources.json"},
-  "package_sha256": "3d8440d2481fd7ec850480753b5b59b7adfc9bf15973a65b06159f1fa1db14ac"
+  "package_sha256": "ae9ef084c5a4d34f64d1b353130762429d76da4936b66081d67224ceaa64765d",
+  "upgrade_asset_sha256": {"Assets/RegionalGolf/Courses/NewMexicoState/Placements.json": "51904549ebfaf9fb0a9cd582af1f7838b329fe494a69f5ed7ccb088fe1cbb564", "Assets/RegionalGolf/Editor/BuildCourses.cs": "6ce8841d2baf82f1cf32ee36da2832f42af37fd6aefadd804d9e436b60a07b4c"}
 }
